@@ -1,4 +1,4 @@
-# Lusion-style AI/ML Portfolio
+# Chetali Choudhary AI/ML Portfolio
 
 A responsive portfolio starter built with **Vite + Three.js + GSAP + Lenis**.
 
